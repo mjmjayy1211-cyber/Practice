@@ -21,3 +21,6 @@ while len(choice_list) < 5:
     elif x == choice:
         print("정답")
         break
+
+if len(choice_list) == 5:
+    print(f"실패. 정답은 {x}입니다")
