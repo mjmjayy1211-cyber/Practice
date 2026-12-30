@@ -1,0 +1,24 @@
+import random
+def get_random(maximum=1000):
+    return random.randint(1, maximum)
+
+x=get_random(10)
+
+choice_list = []
+
+while len(choice_list) < 5:
+
+    choice = int(input("숫자를 입력하세요: "))
+
+    if x > choice:
+        print("Up")
+        choice_list.append(x)
+
+    elif x < choice:
+        print("Down")
+        choice_list.append(x)
+        
+    elif x == choice:
+        print("정답")
+        break
+    
